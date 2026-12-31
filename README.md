@@ -168,6 +168,5 @@ When a check reveals a problem, revisit the stage that shaped it. Check the cent
 | Design reviews | Identifying issues, preserving strengths, and recommending improvements |
 | Image generation prompts | Translating aesthetic goals into concrete visual directions |
 
-## Inspiration
 
 This project began with [tutu’s essay on design and AI aesthetics](https://x.com/tutuMochi/status/2137183809544319305) and evolved through design work and side-by-side comparisons.
