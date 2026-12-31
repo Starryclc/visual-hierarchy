@@ -2,15 +2,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
+**[Download the skill (.zip)](https://github.com/Starryclc/visual-hierarchy/releases/latest/download/visual-hierarchy.zip)**
+
 **Help AI agents think through a design before they start making it.**
-
-**Install globally** · Omit `-g` to install in the current project only.
-
-```bash
-npx skills add Starryclc/visual-hierarchy -g
-```
-
-**[Download the skill (.zip)](https://github.com/Starryclc/visual-hierarchy/releases/latest/download/visual-hierarchy.zip)** · Extract the archive and place the `visual-hierarchy` folder in your agent’s skills directory.
 
 Visual Hierarchy is a design skill for AI agents that create, refine, and review images, posters, websites, mobile interfaces, plugins, and other digital products.
 
@@ -176,5 +170,10 @@ When a check reveals a problem, revisit the stage that shaped it. Check the cent
 | Design reviews | Identifying issues, preserving strengths, and recommending improvements |
 | Image generation prompts | Translating aesthetic goals into concrete visual directions |
 
+## Installation
 
-This project began with [tutu’s essay on design and AI aesthetics](https://x.com/tutuMochi/status/2137183809544319305) and evolved through design work and side-by-side comparisons.
+```bash
+npx skills add Starryclc/visual-hierarchy -g
+```
+
+* This project began with [tutu’s essay on design and AI aesthetics](https://x.com/tutuMochi/status/2137183809544319305) and evolved through design work and side-by-side comparisons.
