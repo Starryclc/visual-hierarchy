@@ -4,6 +4,8 @@
 
 **Help AI agents think through a design before they start making it.**
 
+**[Download the skill (.zip)](https://github.com/Starryclc/visual-hierarchy/releases/latest/download/visual-hierarchy.zip)** · Extract the archive and place the `visual-hierarchy` folder in your agent’s skills directory.
+
 Visual Hierarchy is a design skill for AI agents that create, refine, and review images, posters, websites, mobile interfaces, plugins, and other digital products.
 
 It brings concept development, visual storytelling, information hierarchy, typography, and user experience into one practical workflow. It helps agents make design choices they can explain and check, so the work has a distinctive voice and serves the people who use it.

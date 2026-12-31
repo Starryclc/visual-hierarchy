@@ -4,6 +4,8 @@
 
 **让 AI 在动手设计之前，先学会如何思考设计。**
 
+**[下载 Skill（ZIP）](https://github.com/Starryclc/visual-hierarchy/releases/latest/download/visual-hierarchy.zip)** · 解压后，将 `visual-hierarchy` 文件夹放入 Agent 的 `skills` 目录。
+
 Visual Hierarchy 是一个面向 AI Agent 的通用视觉设计 Skill，适用于图片、海报、网页、移动端界面、插件及其他数字产品的设计、改稿与评审。
 
 它将创意构思、视觉叙事、信息层级、排版设计和用户体验组织成一套可执行的设计工作流，帮助 AI 在不同的设计任务中做出有依据的审美判断，创作出具有辨识度、表现力和实用性的作品。
