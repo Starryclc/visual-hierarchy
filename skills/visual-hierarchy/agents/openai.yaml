@@ -1,4 +1,4 @@
 interface:
-  display_name: "创意方向与视觉层级"
+  display_name: "Visual Hierarchy"
   short_description: "先确定创意与应保留的细节，让海报、网页和插件共享视觉方向"
   default_prompt: "用 $visual-hierarchy 先确定这份设计的创意方向，保留我指定的细节，按实际交付形式完成并检查成品。"
