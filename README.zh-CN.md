@@ -1,50 +1,30 @@
 # Visual Hierarchy · 创意方向与视觉层级
 
-[English](README.md) · [核心指令](SKILL.md) · [交互示例](examples/night-voyage/demo.html)
+[English](README.md) · [简体中文](README.zh-CN.md)
 
-一个用于 Codex 的中文设计 Skill。先找到值得记住的创意，让它参与构图、排版和交互，再决定哪些细节可以精简。适合图片、海报、网页和插件界面的创作、改稿与评审。
+**Visual Hierarchy 是面向 AI Agent 的视觉设计 Skill，适用于图片、海报、网页和插件界面的创作、改稿与评审。**
 
-![《夜航》海报及收藏失败时仍保留票根和入场条件的插件弹窗](examples/night-voyage/preview.jpg)
+它帮助 Agent 在设计时想清楚三个问题。希望人们记住什么？第一眼看向哪里，接下来又会看到什么？哪些细节一旦删掉，作品就失去了自己的味道？
 
-## 为什么要留着票根？
+## 为什么从创意开始
 
-在虚构的《夜航》露天放映活动中，虚线和半圆缺口让海报下方的场次信息看起来像一张电影票。到了 300 像素宽的插件弹窗，票根还能把入场条件与操作区分开。收藏失败时，错误提示出现在场次旁边，观众仍能读到「免费入场」和「雨天顺延」。
+很多设计越改越整齐，却也越来越像同一个模板。问题往往出在过早做减法。一个看似多余的细节，可能恰好承载了作品的情绪、品牌的辨识度，或是用户理解界面的关键线索。
 
-在 GitHub 上打开[交互示例](examples/night-voyage/demo.html)，点击 **Download raw file** 下载后用浏览器打开。也可以直接打开克隆到本机的 HTML 文件。切换到「首次失败」，点击「收藏场次」，再点「重试收藏」。切换到「长片名」和「300 px」可以查看窄屏排版。示例可离线运行，收藏操作仅在页面内模拟。
+Visual Hierarchy 把精简放在创作的后半程。先从内容和使用场景里找出值得表达的想法，再让这个想法决定构图、排版和交互。画面可以安静，也可以热烈。判断设计是否成立，要看它能否传达预期的感受，让人看懂重点，并在需要时顺利完成操作。
 
-## 安装到 Codex
+## 它如何参与设计
 
-在 macOS 或 Linux 终端执行以下命令，然后开启新会话。若目标目录已存在，请先确认已有版本。
+- **探索创意。** 方向开放时，比较不同的表达方式。融合多版草稿时，先辨认各版最值得保留的部分，再围绕同一个想法重新组织。
+- **引导视线。** 根据观看距离、显示尺寸和使用目的，安排主体、文字、留白和操作入口的位置，让人知道先看哪里，再去哪里找细节。
+- **延续视觉特征。** 同一个创意从[图像与海报](references/print-and-image.md)延伸到[网页与插件](references/interfaces.md)时，保留最有辨识度的特征，按新场景重新组织信息和操作。
+- **有选择地精简。** 删除细节前，先判断会失去什么。若它有价值却抢了重点，优先调整位置、大小或对比度。最后回到实际尺寸，检查可读性和操作反馈。
 
-```sh
-git clone https://github.com/Starryclc/visual-hierarchy.git "${CODEX_HOME:-$HOME/.codex}/skills/visual-hierarchy"
-```
+## 兼容性
 
-手动安装时，在技能目录下创建 `visual-hierarchy` 文件夹，放入 [SKILL.md](SKILL.md)、[agents/](agents/) 和 [references/](references/)，保留目录结构。无需安装其他 Skill 或依赖包。实际生成位图或运行浏览器测试时，需要当前环境具备相应工具。
+本项目采用 [Agent Skills 开放标准](https://agentskills.io/specification)，适用于支持该格式的 AI Agent，包括 [Google Antigravity](https://antigravity.google/docs/skills/)、[Claude Code](https://code.claude.com/docs/en/skills) 和 [OpenAI Codex](https://developers.openai.com/codex/skills/)。
 
-## 可以直接使用的请求
-
-**探索创意**
-
-> 用 $visual-hierarchy 为码头露天电影设计一张竖版海报。探索几种将电影和航行联系起来的方式，只交付最合适的一版。在手机尺寸下检查片名、时间和地点。
-
-**融合已有方案**
-
-> 用 $visual-hierarchy 保留 A 版的票根、B 版的插画和片名排法，重新组织为 340 像素宽的插件弹窗。操作失败后仍要看得见入场条件。
-
-**评审现有设计**
-
-> 用 $visual-hierarchy 评审这张截图。先说哪些细节值得保留，再指出阅读顺序在哪里中断，以及改动最小的修正办法。只评审，不改代码。
-
-## 工作方式
-
-1. 方向开放时探索不同构思，改稿时保留用户已经选定的特征。
-2. 用创意决定构图、信息分组或操作反馈。
-3. 建立阅读顺序。删除一处细节前，先判断会失去什么。
-4. 用实际尺寸检查成品。交互界面还要走一遍失败和恢复流程。
-
-具体检查方法见[图像与海报](references/print-and-image.md)和[网页与插件](references/interfaces.md)。
+[核心指令](SKILL.md)和[参考指南](references/)均以简体中文编写，无需安装其他 Skill。不同平台的安装位置和调用方式有所区别。生成图片、编写代码或测试交互时，可用能力取决于当前 Agent 配备的工具。
 
 ## 灵感来源
 
-设计思路最初受到 [tutu 的《到底什么才叫设计？什么才叫“AI 味”？》](https://x.com/tutuMochi/status/2137183809544319305) 启发。《夜航》是为验证海报与插件之间如何延续设计创意而制作的虚构案例。
+本项目最初受到 [tutu 的《到底什么才叫设计？什么才叫“AI 味”？》](https://x.com/tutuMochi/status/2137183809544319305) 启发。

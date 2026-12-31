@@ -1,50 +1,30 @@
 # Visual Hierarchy
 
-[简体中文](README.zh-CN.md) · [Skill instructions](SKILL.md) · [Interactive example](examples/night-voyage/demo.html)
+[English](README.md) · [简体中文](README.zh-CN.md)
 
-A design skill for Codex that helps you choose a visual idea, guide attention, and carry the idea from a poster into a working interface. The skill instructions and reference guides are written in Simplified Chinese.
+**Visual Hierarchy is a design skill for AI agents that create, refine, and review images, posters, websites, and plugin interfaces.**
 
-![Night Voyage poster and a browser popup with a matching ticket stub and a retry action](examples/night-voyage/preview.jpg)
+It guides design decisions with three questions. What should people remember? Where should they look first, and what should they notice next? Which details give the work its character?
 
-## Why keep the ticket stub?
+## Why start with the idea?
 
-In *Night Voyage*, the perforated edge makes the screening details feel like a real ticket. On a narrow browser popup, it separates the admission terms from the action. When saving fails, the retry message appears beside the screening details. The viewer can still see that admission is free and rain postpones the show.
+A design can get tidier with every revision and still lose its character. Simplifying too early can erase the detail that sets the mood, makes a brand recognizable, or helps someone understand how an interface works.
 
-[Download the demo](examples/night-voyage/demo.html) with GitHub’s **Download raw file** button or open it after cloning. It runs offline. Choose **首次失败** and press **收藏场次** twice to see the failure and recovery. Switch to **长片名** and **300 px** to check the long title. The demo simulates a browser extension and stores no bookmarks.
+Visual Hierarchy saves simplification for later. It starts with the subject, the audience, and the setting, then carries one idea through composition, typography, and interaction. The result can be quiet or exuberant. What matters is whether people feel what you intended, find the important information, and know how to act on it.
 
-## Install in Codex
+## How it guides design
 
-On macOS or Linux, clone into an unused skill directory and start a new session.
+- **Explore the concept.** When the brief is open, compare distinct ways to express it. When combining drafts, identify what each one gets right and build a single composition around those strengths.
+- **Guide attention.** Arrange the subject, type, space, and controls around the viewing distance, display size, and task. Give people a clear starting point and a path to the details.
+- **Carry the idea across formats.** When a concept moves from [images and posters](references/print-and-image.md) to [websites and plugins](references/interfaces.md), keep its most recognizable feature and adapt the layout and interaction to the new setting.
+- **Simplify selectively.** Before removing a detail, ask what would be lost. If a useful element competes for attention, try changing its position, size, or contrast. Check readability and feedback at the intended size.
 
-```sh
-git clone https://github.com/Starryclc/visual-hierarchy.git "${CODEX_HOME:-$HOME/.codex}/skills/visual-hierarchy"
-```
+## Compatibility
 
-For a manual install, put [SKILL.md](SKILL.md), [agents/](agents/) and [references/](references/) together inside a directory called `visual-hierarchy` in your skills folder. No other skills or packages are required. Rendering an image or testing a live page requires the relevant tools in your environment.
+This project follows the [Agent Skills open standard](https://agentskills.io/specification). It is designed for agents that support this format, including [Google Antigravity](https://antigravity.google/docs/skills/), [Claude Code](https://code.claude.com/docs/en/skills), and [OpenAI Codex](https://developers.openai.com/codex/skills/).
 
-## Try it
-
-**Create a new direction**
-
-> Use $visual-hierarchy to design a poster for an outdoor film at a ferry terminal. Explore different ways to connect cinema and travel. Deliver one poster with a clear title, screening time and venue. Check the design at phone size.
-
-**Combine two drafts**
-
-> Use $visual-hierarchy to keep the ticket stub from draft A and the illustration and title treatment from draft B. Adapt the composition to a 340 px popup. Keep admission details visible after an error.
-
-**Review a design**
-
-> Use $visual-hierarchy to review this screenshot. Tell me what to preserve, where the reading order breaks down, and the smallest changes that would help. Review only.
-
-## How it works
-
-1. Explore distinct ideas when the direction is open. Preserve the details the user has already chosen.
-2. Let the concept shape the composition, grouping or interaction.
-3. Establish the reading order. Before removing a detail, check what the design would lose.
-4. Test the result at its intended size, including failure states for interactive work.
-
-See [images and posters](references/print-and-image.md) and [web and plugin interfaces](references/interfaces.md) for medium-specific checks.
+The [core instructions](SKILL.md) and [reference guides](references/) are in Simplified Chinese. No other skills are required. Installation paths and invocation methods vary by platform. Image generation, code editing, and interaction testing depend on the tools available to the agent.
 
 ## Inspiration
 
-The starting point was [tutu’s essay on design and AI aesthetics](https://x.com/tutuMochi/status/2137183809544319305). The fictional *Night Voyage* example explores how those ideas work across a poster and an interactive popup.
+This project grew out of [tutu’s essay on design and AI aesthetics](https://x.com/tutuMochi/status/2137183809544319305).
