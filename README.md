@@ -133,7 +133,7 @@ If it draws too much attention, try changing its size, position, color, contrast
 
 ### 05. Keep the design recognizable across formats
 
-The same brand or product may appear in [images and posters](references/print-and-image.md) and across [websites, apps, and plugins](references/interfaces.md).
+The same brand or product may appear in [images and posters](skills/visual-hierarchy/references/print-and-image.md) and across [websites, apps, and plugins](skills/visual-hierarchy/references/interfaces.md).
 
 Identify the features that make the work recognizable. Carry the central idea and brand language into each format, adapting the layout to the available space, information density, and interaction needs.
 

@@ -153,7 +153,7 @@ Visual Hierarchy 不会将某一种风格定义为好设计，也不会简单地
 
 ### 05. 保持跨媒介的设计一致性
 
-同一个品牌或产品，往往需要同时出现在[图像与海报](references/print-and-image.md)、[网页、应用程序和插件界面](references/interfaces.md)中。
+同一个品牌或产品，往往需要同时出现在[图像与海报](skills/visual-hierarchy/references/print-and-image.md)、[网页、应用程序和插件界面](skills/visual-hierarchy/references/interfaces.md)中。
 
 Visual Hierarchy 鼓励提取具有辨识度的视觉特征，并根据不同媒介的特点重新组织它们。
 

@@ -1,0 +1,41 @@
+name: Publish Visual Hierarchy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'skills/visual-hierarchy/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publish-visual-hierarchy
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Package the skill
+        run: |
+          git archive --format=zip --prefix=visual-hierarchy/ \
+            --output=visual-hierarchy.zip HEAD:skills/visual-hierarchy
+          unzip -t visual-hierarchy.zip
+          unzip -p visual-hierarchy.zip visual-hierarchy/SKILL.md | grep -qx 'name: visual-hierarchy'
+      - name: Publish the download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="skill-${GITHUB_SHA:0:12}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists."
+            exit 0
+          fi
+          gh release create "$tag" visual-hierarchy.zip \
+            --target "$GITHUB_SHA" --latest \
+            --title "Visual Hierarchy · ${GITHUB_SHA:0:7}" \
+            --notes "Download visual-hierarchy.zip and extract the visual-hierarchy folder into your agent's skills directory."
