@@ -168,14 +168,6 @@ When a check reveals a problem, revisit the stage that shaped it. Check the cent
 | Design reviews | Identifying issues, preserving strengths, and recommending improvements |
 | Image generation prompts | Translating aesthetic goals into concrete visual directions |
 
-## Compatibility
-
-Visual Hierarchy follows the [Agent Skills open standard](https://agentskills.io/specification). It is designed for agents that support this format, including [Google Antigravity](https://antigravity.google/docs/skills/), [Claude Code](https://code.claude.com/docs/en/skills), and [OpenAI Codex](https://developers.openai.com/codex/skills/).
-
-The [core instructions](SKILL.md) and [reference guides](references/) are in Simplified Chinese. The skill works independently or alongside skills for frontend development, UI/UX design, image generation, and design systems.
-
-The design instructions require no particular model, framework, or third-party tool. Installation paths and invocation methods vary by platform. Image generation, code editing, and interaction testing depend on the tools available to the agent.
-
 ## Inspiration
 
 This project began with [tutu’s essay on design and AI aesthetics](https://x.com/tutuMochi/status/2137183809544319305) and evolved through design work and side-by-side comparisons.

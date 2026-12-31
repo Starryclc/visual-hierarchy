@@ -190,14 +190,6 @@ Visual Hierarchy 鼓励提取具有辨识度的视觉特征，并根据不同媒
 | 设计评审 | 发现问题、保留优点与提出优化方案 |
 | 图像生成提示词 | 将抽象的审美需求转化为具体的视觉描述 |
 
-## 兼容性
-
-Visual Hierarchy 遵循 [Agent Skills 开放标准](https://agentskills.io/specification)，适用于支持该标准的 AI Agent，包括 [Google Antigravity](https://antigravity.google/docs/skills/)、[Claude Code](https://code.claude.com/docs/en/skills) 和 [OpenAI Codex](https://developers.openai.com/codex/skills/)。
-
-[核心指令](SKILL.md)和[参考指南](references/)均以简体中文编写。它可以独立使用，也可以与其他前端开发、UI/UX 设计、图像生成和设计系统类 Skill 配合使用。
-
-核心设计指令不依赖特定模型、框架或第三方工具。不同平台的安装位置和调用方式有所区别。实际的图像生成、代码实现和交互测试能力取决于 Agent 所处的运行环境。
-
 ## 灵感来源
 
 本项目最初受到 [tutu 的《到底什么才叫设计？什么才叫“AI 味”？》](https://x.com/tutuMochi/status/2137183809544319305) 启发，并在后续的设计实践和对照测试中逐步完善。
