@@ -1,16 +1,11 @@
 # Visual Hierarchy
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [简体中文](README.zh-CN.md)  ·
+
+**[下载 Skill（ZIP）](https://github.com/Starryclc/visual-hierarchy/releases/latest/download/visual-hierarchy.zip)** · 
+
 
 **让 AI 在动手设计之前，先学会如何思考设计。**
-
-**全局安装** · 如需仅在当前项目中安装，去掉 `-g` 即可。
-
-```bash
-npx skills add Starryclc/visual-hierarchy -g
-```
-
-**[下载 Skill（ZIP）](https://github.com/Starryclc/visual-hierarchy/releases/latest/download/visual-hierarchy.zip)** · 解压后，将 `visual-hierarchy` 文件夹放入 Agent 的 `skills` 目录。
 
 Visual Hierarchy 是一个面向 AI Agent 的通用视觉设计 Skill，适用于图片、海报、网页、移动端界面、插件及其他数字产品的设计、改稿与评审。
 
@@ -197,5 +192,10 @@ Visual Hierarchy 鼓励提取具有辨识度的视觉特征，并根据不同媒
 | 浏览器插件 | 有限空间、核心操作与状态变化 |
 | 设计评审 | 发现问题、保留优点与提出优化方案 |
 | 图像生成提示词 | 将抽象的审美需求转化为具体的视觉描述 |
+
+## 安装
+```bash
+npx skills add Starryclc/visual-hierarchy -g
+```
 
 * 本项目最初受到 [tutu 的《到底什么才叫设计？什么才叫“AI 味”？》](https://x.com/tutuMochi/status/2137183809544319305) 启发，并在后续的设计实践和对照测试中逐步完善。
